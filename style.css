@@ -1,5 +1,4 @@
 body {
-    padding 30px 20px;
     background: #ff0000;
     background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(184, 0, 93, 1) 20%, rgba(117, 146, 0, 1) 40%, rgba(115, 0, 184, 1) 60%, rgba(223, 0, 186, 1) 80%, rgba(255, 0, 0, 1) 100%);
     margin: 10px;
@@ -15,8 +14,8 @@ header {
 }
 
 .friends__container {
-    display: flex;
-    gap: 20px;
+    display: flexbox;
+    gap: 200px;
 }
 
 .text {
@@ -24,7 +23,8 @@ header {
 }
 
 .friends {
-    width: 400px;
+    width: 200px;
+    height: 200px;
     border: 2px solid rgb(26, 26, 26);
 }
 
@@ -303,3 +303,5 @@ h6 {
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
 }
+
+
