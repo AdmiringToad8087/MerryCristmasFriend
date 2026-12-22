@@ -231,7 +231,6 @@ h6 {
     width: 500px;
     border: 2px solid rgb(26, 26, 26);
 }
-
 .ci {
     width: 200px;
     border: 2px solid rgb(26, 26, 26);
@@ -247,10 +246,17 @@ h6 {
     background: #0400ff;
     background: radial-gradient(circle, rgba(4, 0, 255, 0.84) 0%, rgba(255, 255, 255, 0.55) 100%);
     padding: 20px;
-    height: 255px;
+    width: 630px;
+     height: 340px;
     border: 2px solid rgb(26, 26, 26);
     display: flex;
-    gap: 100px;
+    gap: 50px;
+}
+p {
+    font-size: 20px;
+}
+.fsfsf {
+    font-size: 15px;
 }
 .close {
     width: 330px;
@@ -280,7 +286,6 @@ h6 {
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
     -webkit-text-stroke: 1px #000000;
-    font-size: 35px;
 }
 .info-4 {
     color: rgb(141, 0, 0);
@@ -303,5 +308,7 @@ h6 {
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
 }
+
+
 
 
