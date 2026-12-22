@@ -1,0 +1,260 @@
+body {
+    background: #ff0000;
+    background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(184, 0, 93, 1) 20%, rgba(117, 146, 0, 1) 40%, rgba(115, 0, 184, 1) 60%, rgba(223, 0, 186, 1) 80%, rgba(255, 0, 0, 1) 100%);
+    margin: 10px;
+}
+
+header {
+    padding: 30px 20px;
+}
+
+.mc {
+    border: 2px solid rgb(26, 26, 26);
+    align-items: right;
+}
+
+.friends__container {
+    display: flex;
+    gap: 20px;
+}
+
+.text {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.friends {
+    width: 600px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: blue;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+
+.gallery__container_containe {
+    padding-block: 40px;
+}
+
+h2 {
+    color: rgb(153, 0, 255);
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.loll {
+    display: flex;
+    gap: 20px;
+}
+
+
+.eee {
+    width: 500px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.eeee {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.eeeee {
+    width: 405px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+h3 {
+    color: rgb(153, 0, 255);
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.dd {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+    display: flex;
+}
+
+.ddd {
+    width: 230px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.pdd {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.ab {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+h4 {
+    color: rgb(153, 0, 255);
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.pa {
+    width: 320px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.paa {
+    width: 190px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.dddd {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+h5 {
+    color: rgb(153, 0, 255);
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.sk {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.skk {
+    width: 230px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.sskk {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+h6 {
+    color: rgb(153, 0, 255);
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.lik {
+    width: 400px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.likk {
+    width: 200px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.likkk {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.kik {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.gog {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.dog {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.gogd {
+    width: 200px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.vostok {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.vostoks {
+    width: 200px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.ygo {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.gak {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.gakk {
+    width: 200px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.kag {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.cit {
+    width: 300px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.citt {
+    width: 500px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.ci {
+    width: 200px;
+    border: 2px solid rgb(26, 26, 26);
+}
+
+.cat {
+    color: rgb(34, 0, 56);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+
+.footer__title {}
+
+.progress {
+    
+    background: #0400ff;
+    background: radial-gradient(circle, rgba(4, 0, 255, 0.84) 0%, rgba(255, 255, 255, 0.55) 100%);
+    padding: 20px;
+    height: 200px;
+    border: 2px solid rgb(26, 26, 26);
+    display: flex;
+    gap: 100px;
+}
+.close {
+    width: 280px;
+    border: 2px solid rgb(26, 26, 26);
+}
