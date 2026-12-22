@@ -23,7 +23,7 @@ header {
 }
 
 .friends {
-    width: 600px;
+    width: 400px;
     border: 2px solid rgb(26, 26, 26);
 }
 
@@ -241,20 +241,64 @@ h6 {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     text-align: center;
 }
-
-.footer__title {}
-
 .progress {
     
     background: #0400ff;
     background: radial-gradient(circle, rgba(4, 0, 255, 0.84) 0%, rgba(255, 255, 255, 0.55) 100%);
     padding: 20px;
-    height: 200px;
+    height: 255px;
     border: 2px solid rgb(26, 26, 26);
     display: flex;
     gap: 100px;
 }
 .close {
-    width: 280px;
+    width: 330px;
     border: 2px solid rgb(26, 26, 26);
+}
+.info--1 {
+    color: rgb(0, 17, 255);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+} 
+.info {
+    color: rgb(94, 255, 0);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+.info-1 {
+    color: rgb(98, 0, 255);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+.info-2 {
+    color: rgb(255, 0, 255);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}.info-3 {
+    color: rgb(63, 63, 63);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    -webkit-text-stroke: 1px #000000;
+    font-size: 35px;
+}
+.info-4 {
+    color: rgb(141, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.info-5 {
+    color: rgb(25, 0, 255);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+.info-6 {
+    color: rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+.info-7 {
+    color: rgb(238, 255, 0);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
 }
